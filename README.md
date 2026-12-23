@@ -158,3 +158,8 @@ Matrix result: `271 / 271` checks passed across `-O0..-O3` (`dlopen` and `LD_PRE
 | `NISTMEM_OBJDUMP` | `0` | Opt-in `/usr/bin/llvm-objdump` crash annotation (off under `AT_SECURE`, `lockdown`, or `strict` seccomp) |
 | `NISTMEM_NO_DUMP` | `0` | Call `prctl(PR_SET_DUMPABLE, 0)` on startup |
 | `NISTMEM_VERBOSE` | `0` | Emit startup/diagnostic lines |
+
+
+
+**Made with AI assistance?** Yes. Sorry.
+
