@@ -1,4 +1,4 @@
-# libnistmem (`libnistmem.so`)
+# libnistmem (`libnistmem.so`) [not yet published]
 
 Linux x86_64 Rust shared library (`cdylib` + `rlib`) for guarded heap allocation, PLT/GOT and C-sink interposition (`LD_PRELOAD` or runtime `dlopen()`), post-`dlopen` runtime wrappers, hardware fault handling, and `seccomp-bpf` W^X enforcement.
 
