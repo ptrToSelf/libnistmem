@@ -159,7 +159,9 @@ Matrix result: `271 / 271` checks passed across `-O0..-O3` (`dlopen` and `LD_PRE
 | `NISTMEM_NO_DUMP` | `0` | Call `prctl(PR_SET_DUMPABLE, 0)` on startup |
 | `NISTMEM_VERBOSE` | `0` | Emit startup/diagnostic lines |
 
-
+**[!!!] Note: NISTMEM_NO_DUMP is not a security boundary by itself.
+  A user who can modify the process environment or intercept the setting may 
+  enable or disable it; additional safeguards are required.**
 
 **Made with LLM assistance?** Yes.
 
