@@ -161,5 +161,5 @@ Matrix result: `271 / 271` checks passed across `-O0..-O3` (`dlopen` and `LD_PRE
 
 
 
-**Made with AI assistance?** Yes. Sorry.
+**Made with LLM assistance?** Yes.
 
