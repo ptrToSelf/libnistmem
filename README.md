@@ -161,7 +161,7 @@ Matrix result: `271 / 271` checks passed across `-O0..-O3` (`dlopen` and `LD_PRE
 
 **[!!!] Note: NISTMEM_NO_DUMP is not a security boundary by itself.
   A user who can modify the process environment or intercept the setting may 
-  enable or disable it; additional safeguards are required.**
+  enable or disable it by supplying env var and hooking; additional safeguards are required.**
 
 **Made with LLM assistance?** Yes.
 
